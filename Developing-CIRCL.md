@@ -1,6 +1,6 @@
 Check [www.circl.directory] for CIRCL description.
 
-# Coding guideline
+# Coding guidelines
 
 wip
 
