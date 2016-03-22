@@ -12,7 +12,7 @@
 
 The main development OS is Linux, it is therefore the recommended os.
 To help deployment we provide a VirtualBox VM to the following link:
-https://doc.circl.ch/vm/dev
+https://doc.circl.ch/vms/dev.ova
 
 ## Linux (ubuntu)
 
