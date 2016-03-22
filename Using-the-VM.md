@@ -8,6 +8,7 @@ To log in the VM use the following credentials:
 Once started, you can launch the server by typing
 
     $ cd circl
+    $ sudo service elasticsearch start
     $ passenger start
 
 And log in the CIRCL using the virtual machine IP on port 5000
