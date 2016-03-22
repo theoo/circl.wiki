@@ -60,10 +60,12 @@ It is currently translated in french.
 
 The translation string is a scope which should match the following pattern:
     
-    model.views
-    model.views
-    model.views
-    model.views
+    model.views      <- to store the view keys
+    model.views.page <- if theres is a lot a views, page scope can be added 
+    model.errors     <- errors explanations 
+    model.notices    <- notices explanations
+    model.mail       <- mail related strings
+    model.resque     <- background tasks related strings
 
 ## UI
 
