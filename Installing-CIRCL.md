@@ -10,7 +10,7 @@
 
 # Development env
 
-The main development OS is Linux, it is therefore the recommended os.
+The main development OS is Linux, it is therefore the recommended OS.
 To help deployment we provide a VirtualBox VM to the following link:
 https://doc.circl.ch/vms/dev.ova
 
@@ -24,7 +24,7 @@ https://doc.circl.ch/vms/dev.ova
 
 **install elasticsearch**
 
-go to https://www.elastic.co/downloads and select copy link to .dev file
+go to https://www.elastic.co/downloads and copy the link to .dev file
 
     $ wget https://download.elasticsearch.org/elasticsearch/release/org/elasticsearch/distribution/deb/elasticsearch/2.2.1/elasticsearch-2.2.1.deb # (for example)
     $ sudo dpkg -i elasticsearch-2.2.1.deb
