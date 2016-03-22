@@ -1,1 +1,4 @@
-Welcome to the circl wiki!
+Welcome to CIRCL wiki!
+
+* [[Installing CIRCL]]
+* [[Developing CIRCL]]
